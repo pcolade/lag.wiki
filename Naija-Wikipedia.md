@@ -1,8 +1,8 @@
 <br><br>
 [pcm.wikipedia.org](https://pcm.wikipedia.org/)
 ***
-<pre>
 <div style="white-space: pre-wrap; overflow-wrap: break-word;">
+<pre>
 '''Luis Gerardo Cabrera Herrera''' (wey dem [[bon]] for 11 October 1955) na Ecuadorean big choch lida for Katolik Choch wey dey sav as archbishop for Archdiocese of Guayaquil.
 
 ==Wetin e tok==
@@ -11,5 +11,5 @@
 
 [[Category:Katolik bishop]]
 [[Category:Pipul wey dem bon for 1955]]
-</div>
 </pre>
+</div>
