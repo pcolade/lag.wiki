@@ -3,7 +3,7 @@ Mario Antonio Cargnello
 [pcm.wikiquote.org](https://pcm.wikiquote.org/)
 ***
 
-`'''Mario Antonio Cargnello''' (wey dem [[bon]] for 20 March 1952) na Argentine big choch lida for Katolik Choch wey dey serve as archbishop for Archdiocese of Salta.`
+`'''Mario Antonio Cargnello''' (wey dem [[bon]] for 20 March 1952) na Argentine big choch lida for Katolik Choch wey dey serve as archbishop for Archdiocese of Salta.`<br><br>
 
 
 `==Wetin e tok==`<br>
