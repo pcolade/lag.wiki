@@ -10,6 +10,8 @@ Wahab Dosunmu
 `==Pesin wey dey fayit for politiks chenj==`<br>
 `Dosunmu na pesin wey dey fayit for govment chenj and e bi big lida inside one grup wey dem dey kol National Democratic Coalition (NADECO). Dis politishan wey don kpai na one of di pipul wey fayit mek di 12 June 1993 elekshon wey MKO Abiola win stand gidigba tru dat NADECO grup.`<br><br>
 
+`==Wia dem gada di tori==`<br><br>
+
 `[[Katigori:Naija pipul]]`<br>
 `[[Katigori:Tori about pipul life]]`<br>
 `[[Katigori:Pipul wey dem bon for 1939]]`<br>
